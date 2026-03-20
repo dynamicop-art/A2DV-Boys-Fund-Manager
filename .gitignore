@@ -1,0 +1,6 @@
+node_modules/
+server/fund.db
+server/fund.db-wal
+server/fund.db-shm
+.env
+*.log

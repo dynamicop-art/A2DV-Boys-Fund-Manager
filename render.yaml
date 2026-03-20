@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: a2dv-fund-manager
+    env: node
+    buildCommand: npm install
+    startCommand: node server/index.js
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: NODE_ENV
+        value: production
